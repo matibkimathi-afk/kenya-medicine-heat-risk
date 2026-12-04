@@ -1,0 +1,13 @@
+facility_id,facility_name,county,facility_type,building_offset_c,lat,lon,synthetic
+F01,Lodwar sub-county hospital store,Turkana,Hospital,2.0,3.1350000000000002,35.603,True
+F02,Garissa dispensary,Garissa,Dispensary,4.0,-0.502,39.705999999999996,True
+F03,Hola health centre,Tana River,Health centre,3.5,-1.462,40.053000000000004,True
+F04,Mombasa county pharmacy store,Mombasa,Hospital,1.0,-4.003,39.627,True
+F05,Kilifi dispensary,Kilifi,Dispensary,3.5,-3.7279999999999998,39.868,True
+F06,Wajir health centre,Wajir,Health centre,3.0,1.685,40.012,True
+F07,Kitui dispensary,Kitui,Dispensary,3.5,-1.364,38.053999999999995,True
+F08,Kisumu county hospital store,Kisumu,Hospital,1.5,-0.116,34.757999999999996,True
+F09,Machakos health centre,Machakos,Health centre,2.5,-1.521,37.251,True
+F10,Nairobi county medical store,Nairobi,Hospital,0.5,-1.333,36.786,True
+F11,Nakuru dispensary,Nakuru,Dispensary,3.0,-0.256,36.131,True
+F12,Eldoret health centre,Uasin Gishu,Health centre,2.0,0.559,35.262,True
