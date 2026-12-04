@@ -6,7 +6,7 @@ Many medicines are labelled *"store below 25 °C"* or *"store below 30 °C"*. Mo
 
 This project turns 26 years of **real daily climate data for all 47 counties** into a county priority list for cooling and temperature monitoring. It also includes a **logger data-quality pipeline** that cleans store-room temperature records and calculates **mean kinetic temperature (MKT)**, the standard measure for judging storage conditions over time.
 
-**Live app:** `https://<your-app>.streamlit.app` · **Tableau dashboard:** `https://public.tableau.com/app/profile/benson.kimathi/...`
+**Live app:** [kenya-medicine-heat-risk.streamlit.app](https://kenya-medicine-heat-risk.streamlit.app) · **Tableau dashboard:** [Kenya Medicine Heat-Risk Explorer on Tableau Public](https://public.tableau.com/app/profile/benson.kimathi/viz/KenyaMedicineHeat-RiskExplorer/KenyaMedicineHeat-RiskExplorer)
 
 ![Logger data quality tab](reports/figures/app_logger_qc.png)
 
